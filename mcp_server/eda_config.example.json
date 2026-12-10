@@ -1,0 +1,31 @@
+{
+  "modelsim": {
+    "bin_dir": "",
+    "vlog": "",
+    "vsim": "",
+    "vlib": "",
+    "vmap": "",
+    "license_file": ""
+  },
+  "vivado": {
+    "version": "",
+    "root_dir": "",
+    "bin_dir": "",
+    "vivado": "",
+    "xvlog": "",
+    "xelab": "",
+    "xsim": "",
+    "glbl": ""
+  },
+  "diamond": {
+    "version": "",
+    "root_dir": "",
+    "bin_dir": "",
+    "pnmainc": "",
+    "pnmain": "",
+    "synpwrap": "",
+    "sim_verilog_dir": "",
+    "license_file": "",
+    "lattice_ini_path": ""
+  }
+}

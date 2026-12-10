@@ -1,0 +1,18 @@
+{
+  "name": "fpga-verilog2001",
+  "displayName": "FPGA Verilog-2001 开发套件 (AMD / Zynq & Lattice)",
+  "version": "1.2.0",
+  "description": "面向严格 Verilog-2001 (IEEE 1364-2001) 的可移植 FPGA 开发插件，内置自动探测本地 ModelSim/Questa、AMD Vivado 与 Lattice Diamond 的三引擎 MCP Server，覆盖 AMD Vivado/Zynq 与 Lattice Diamond (ECP3/ECP5/MachXO) 的设计规范、仿真、综合实现与审查闭环。",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "s09071",
+    "url": "https://github.com/s09071"
+  },
+  "homepage": "https://github.com/s09071/fpga-verilog2001",
+  "repository": "https://github.com/s09071/fpga-verilog2001",
+  "suggestedPrompts": [
+    "按严格 Verilog-2001 规范帮我设计一个可综合模块并附带自检 Testbench",
+    "帮我审查当前 Verilog 代码的 2001 语法合规性、跨时钟域 (CDC) 与综合隐患",
+    "为当前工程编写 AMD Vivado (XDC/Zynq) 或 Lattice Diamond (ECP3/ECP5 LPF/LDC) 约束与 Tcl 脚本"
+  ]
+}

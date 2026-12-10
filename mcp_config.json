@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "fpga-verilog2001-eda": {
+      "command": "python",
+      "args": [
+        "-u",
+        "${PLUGIN_ROOT}/mcp_server/eda_mcp_server.py"
+      ],
+      "env": {
+        "PYTHONIOENCODING": "utf-8",
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}

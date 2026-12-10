@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+mcp_server/eda_config.json
+*.log
+*.jou
+*.wlf
+*.wdb
+*.vcd
+*.fst

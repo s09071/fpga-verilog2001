@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="chipGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <!-- Chip Pins: Top -->
+  <g stroke="#0EA5E9" stroke-width="4" stroke-linecap="round">
+    <line x1="40" y1="16" x2="40" y2="28"/>
+    <line x1="56" y1="16" x2="56" y2="28"/>
+    <line x1="72" y1="16" x2="72" y2="28"/>
+    <line x1="88" y1="16" x2="88" y2="28"/>
+    <!-- Bottom -->
+    <line x1="40" y1="100" x2="40" y2="112"/>
+    <line x1="56" y1="100" x2="56" y2="112"/>
+    <line x1="72" y1="100" x2="72" y2="112"/>
+    <line x1="88" y1="100" x2="88" y2="112"/>
+    <!-- Left -->
+    <line x1="16" y1="40" x2="28" y2="40"/>
+    <line x1="16" y1="56" x2="28" y2="56"/>
+    <line x1="16" y1="72" x2="28" y2="72"/>
+    <line x1="16" y1="88" x2="28" y2="88"/>
+    <!-- Right -->
+    <line x1="100" y1="40" x2="112" y2="40"/>
+    <line x1="100" y1="56" x2="112" y2="56"/>
+    <line x1="100" y1="72" x2="112" y2="72"/>
+    <line x1="100" y1="88" x2="112" y2="88"/>
+  </g>
+  <!-- Chip Body -->
+  <rect x="28" y="28" width="72" height="72" rx="10" fill="#0F172A" stroke="url(#chipGrad)" stroke-width="4"/>
+  <!-- Inner Fabric Grid -->
+  <g stroke="#334155" stroke-width="1.5">
+    <line x1="46" y1="36" x2="46" y2="92"/>
+    <line x1="64" y1="36" x2="64" y2="92"/>
+    <line x1="82" y1="36" x2="82" y2="92"/>
+    <line x1="36" y1="48" x2="92" y2="48"/>
+    <line x1="36" y1="80" x2="92" y2="80"/>
+  </g>
+  <!-- Digital Clock / Signal Waveform -->
+  <polyline
+    points="36,72 46,72 46,52 60,52 60,72 72,72 72,52 84,52 84,72 92,72"
+    fill="none"
+    stroke="url(#waveGrad)"
+    stroke-width="4.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"/>
+  <!-- Pin 1 Dot -->
+  <circle cx="38" cy="38" r="3" fill="#F59E0B"/>
+</svg>
